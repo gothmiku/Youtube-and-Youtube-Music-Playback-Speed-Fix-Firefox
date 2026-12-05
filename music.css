@@ -1,0 +1,100 @@
+.ss-btn {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 8px;
+  border-radius: 20px;
+  font: 500 13px/1 Roboto, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--yt-spec-text-secondary, rgba(255, 255, 255, 0.7));
+  cursor: pointer;
+  user-select: none;
+}
+.ss-btn:hover {
+  color: var(--yt-spec-text-primary, #fff);
+  background: rgba(255, 255, 255, 0.1);
+}
+.ss-btn.ss-active {
+  color: var(--yt-spec-text-primary, #fff);
+}
+.ss-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+
+.ss-pop {
+  position: fixed;
+  z-index: 10000;
+  box-sizing: border-box;
+  width: 264px;
+  padding: 14px 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #212121;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  font: 400 13px/1.3 Roboto, Arial, sans-serif;
+}
+.ss-pop[hidden] {
+  display: none;
+}
+.ss-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.ss-title,
+.ss-value {
+  font-weight: 500;
+}
+.ss-value {
+  font-variant-numeric: tabular-nums;
+}
+.ss-slider {
+  width: 100%;
+  margin: 0;
+  accent-color: #fff;
+  cursor: pointer;
+}
+.ss-presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.ss-preset {
+  all: unset;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 8px 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.ss-preset:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.ss-preset[aria-pressed='true'] {
+  background: #fff;
+  color: #0f0f0f;
+  font-weight: 500;
+}
+.ss-preset:focus-visible,
+.ss-pitch input:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.ss-pitch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+}
